@@ -70,6 +70,8 @@ exec-on-workspace-change = ['/bin/bash', '-c',
 
     # Layout toggles
     alt-slash       = 'layout tiles horizontal vertical'
+    # alt-t: same as alt-slash, for layouts where / needs Shift (Italian: Shift+7, which hits alt-shift-7)
+    alt-t           = 'layout tiles horizontal vertical'
     alt-comma       = 'layout accordion horizontal vertical'
     alt-shift-space = 'layout floating tiling'
     alt-f           = 'macos-native-fullscreen'
